@@ -179,6 +179,32 @@ Murshidabad College of Engineering and Technology
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=From+Ideas+to+Applications;Building+Real+World+Projects;Learning+Through+Development" alt="Project Animation"/>
 </p>
 
+
+<p align="center">
+  <a href="https://github.com/Shekh-Dalim/Employee_management_System">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Shekh-Dalim&repo=Employee_management_System&theme=tokyonight&border_color=38BDF8&bg_color=0D1117&title_color=38BDF8"/>
+  </a>
+  <a href="https://github.com/Shekh-Dalim/Complete_Project_Auth_App">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Shekh-Dalim&repo=Complete_Project_Auth_App&theme=tokyonight&border_color=7C3AED&bg_color=0D1117&title_color=A78BFA"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shekh-Dalim/Dsa-java">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Shekh-Dalim&repo=Dsa-java&theme=tokyonight&border_color=22C55E&bg_color=0D1117&title_color=22C55E"/>
+  </a>
+  <a href="https://github.com/Shekh-Dalim/leetcodeprogram">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Shekh-Dalim&repo=leetcodeprogram&theme=tokyonight&border_color=F59E0B&bg_color=0D1117&title_color=F59E0B"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shekh-Dalim/Netflix-clone-">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Shekh-Dalim&repo=Netflix-clone-&theme=tokyonight&border_color=EF4444&bg_color=0D1117&title_color=EF4444"/>
+  </a>
+</p>
+
+
 ### 👨‍💼 Employee Management System
 
 ![Status](https://img.shields.io/badge/Status-Deployed-22C55E?style=for-the-badge)
