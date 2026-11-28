@@ -1,118 +1,195 @@
 
-<h1 align="center">Hi there, I'm Shekh Dalim 👋</h1>
-
-<h3 align="center">
-Java Full Stack Developer | Spring Boot Developer | Backend Engineer
-</h3>
+<!-- ==================== PREMIUM HEADER ==================== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%26+Spring+Security;RESTful+API+Development;Exploring+Microservices+%26+System+Design;Passionate+Problem+Solver" alt="Typing SVG" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:1D4ED8,70:7C3AED,100:0891B2&height=250&section=header&text=SHEKH%20DALIM&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Java%20Full%20Stack%20Developer&descSize=23&descAlignY=55" alt="Shekh Dalim"/>
+</p>
+
+<h2 align="center">👋 Hello World! Welcome to My GitHub</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&height=65&lines=Java+Full+Stack+Developer;Spring+Boot+%26+Spring+Security;Building+Secure+RESTful+APIs;Passionate+Backend+Developer;600%2B+DSA+Problems+Solved;Turning+Ideas+Into+Code" alt="Typing Animation"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shekh-Dalim&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/Full_Time-Developer-22C55E?style=for-the-badge" alt="Employment"/>
+  <img src="https://img.shields.io/badge/JSpiders-Trained-7C3AED?style=for-the-badge" alt="Training"/>
+  <img src="https://img.shields.io/badge/B.Tech-CSE-2563EB?style=for-the-badge" alt="Education"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Shekh-Dalim&label=Profile%20Views&color=2563EB&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/Shekh-Dalim?label=Followers&style=for-the-badge&color=7C3AED&logo=github" alt="Followers"/>
 </p>
 
 ---
+
+<!-- ==================== ABOUT ME ==================== -->
 
 ## 👨‍💻 About Me
 
-I'm a Java Full Stack Developer from India, passionate about building secure backend systems, scalable applications, and modern web solutions.
+<img align="right" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Animation"/>
 
-- 💼 Working as a Junior Java Full Stack Developer at **Yolopment Private Limited**.
-- 🎓 B.Tech in Computer Science and Engineering.
-- ⚙️ Skilled in Java, Spring Boot, Spring Security, Hibernate, and RESTful APIs.
-- 🚀 Exploring Microservices, Redis, Apache Kafka, and System Design.
-- 🔐 Interested in authentication, authorization, and backend security.
-- 🚕 Building **RideSwift**, a real-time driver matching and ride-booking backend.
-- ✈️ Developing a backend-based Airline Booking System.
+I'm a **Java Full Stack Developer** from India with a strong interest in backend development, secure RESTful APIs, and practical software solutions.
+
+- 💼 Currently working as a **Full-Time Junior Java Full Stack Developer at Yolopment Private Limited**.
+- 📚 Completed **Java Full Stack Development Training at JSpiders**.
+- 🎓 B.Tech graduate in Computer Science and Engineering.
+- ☕ Java is my primary programming language.
+- 💻 Familiar with C and C++ programming.
+- ⚙️ Hands-on experience with Spring Boot and Spring Security.
+- 🔐 Passionate about backend security and authentication.
 - 🧩 Solved **600+ Data Structures and Algorithms problems**.
-- 🤝 Open to collaborating on Java and backend development projects.
-- 📫 Reach me at: **[dalim2002shekh@gmail.com](mailto:dalim2002shekh@gmail.com)**
+- 🌱 Continuously learning advanced backend technologies.
+- 🤝 Open to collaboration and professional growth.
+- 📫 Reach me at **[dalim2002shekh@gmail.com](mailto:dalim2002shekh@gmail.com)**.
+
+<br clear="all"/>
 
 ---
+
+<!-- ==================== CORE STRENGTHS ==================== -->
+
+## 💎 Core Technical Strengths
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-2563EB?style=for-the-badge"/>
+</p>
+
+| Domain | Technical Strengths |
+|---|---|
+| ☕ Java Development | Core Java, OOP, Collections, Exception Handling |
+| ⚙️ Backend Development | Spring Boot, Spring MVC, RESTful APIs |
+| 🔐 Application Security | Spring Security, JWT, Authentication, RBAC |
+| 🗄️ Database Management | SQL, PostgreSQL, MySQL, Hibernate, JPA |
+| 🏗️ Backend Architecture | Layered Architecture, Dependency Injection |
+| 🧪 API Development | CRUD Operations, Validation, Postman Testing |
+| 🎨 Frontend Development | HTML, CSS, JavaScript |
+| 🧩 Problem Solving | Data Structures and Algorithms |
+
+---
+
+<!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+
+## 💼 Professional Experience
+
+### Junior Java Full Stack Developer
+
+**Yolopment Private Limited**
+
+![Employment](https://img.shields.io/badge/Employment-Full_Time-22C55E?style=flat-square)
+![Duration](https://img.shields.io/badge/Jan_2026-Present-2563EB?style=flat-square)
+
+- Developing responsive web interfaces using HTML, CSS, and JavaScript for live client projects.
+- Supporting RESTful API integration and frontend-backend communication.
+- Collaborating with developers and clients on requirements analysis and software development.
+- Working on debugging, troubleshooting, and issue resolution.
+
+---
+
+<!-- ==================== TECHNICAL TRAINING ==================== -->
+
+## 📚 Technical Training
+
+### Java Full Stack Development — JSpiders
+
+![Training](https://img.shields.io/badge/Technical_Training-Completed-22C55E?style=flat-square)
+![Duration](https://img.shields.io/badge/July_2025-December_2025-7C3AED?style=flat-square)
+
+Successfully completed Java Full Stack Development training with hands-on experience in:
+
+- Core Java, Object-Oriented Programming, Collections, and Exception Handling.
+- Spring Boot, Spring MVC, Hibernate, and JPA.
+- SQL, PostgreSQL, and RESTful API development.
+- Practical backend application development.
+
+---
+
+<!-- ==================== EDUCATION ==================== -->
+
+## 🎓 Education
+
+### Bachelor of Technology (B.Tech)
+
+**Computer Science and Engineering**
+
+Murshidabad College of Engineering and Technology
+
+![Graduation](https://img.shields.io/badge/Graduation-2025-2563EB?style=flat-square)
+![CGPA](https://img.shields.io/badge/CGPA-7.89%2F10-22C55E?style=flat-square)
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
 
 ## 🛠️ Languages and Technologies
 
-### Programming Languages
+### ☕ Primary Programming Language
 
-![Programming Languages](https://skillicons.dev/icons?i=java,js)
+<img src="https://skillicons.dev/icons?i=java&theme=dark" width="65" alt="Java"/>
 
-### Backend Development
+`Core Java` `OOP` `Collections Framework` `Exception Handling`
 
-![Backend Development](https://skillicons.dev/icons?i=spring,hibernate)
+### 💻 Additional Programming Languages
 
-- Spring Boot
-- Spring MVC
-- Spring Security
-- Spring Data JPA
-- RESTful APIs
-- JWT Authentication
-- Role-Based Access Control (RBAC)
+![Languages](https://skillicons.dev/icons?i=c,cpp,js&theme=dark)
 
-### Frontend Development
+`C` `C++` `JavaScript` `SQL`
 
-![Frontend Development](https://skillicons.dev/icons?i=html,css,js,react,tailwind)
+### ⚙️ Backend Development
 
-### Databases and Caching
+![Backend](https://skillicons.dev/icons?i=spring,hibernate&theme=dark)
 
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,redis)
+`Spring Boot` `Spring MVC` `Spring Security`
 
-- PostgreSQL
-- MySQL
-- H2 Database
-- Redis GEO
+`Spring Data JPA` `Hibernate` `RESTful APIs`
 
-### Messaging and Infrastructure
+`JWT Authentication` `RBAC`
 
-![Infrastructure](https://skillicons.dev/icons?i=kafka,docker)
+### 🎨 Frontend Development
 
-- Apache Kafka
-- Event-Driven Communication
-- Docker Compose
+![Frontend](https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark)
 
-### Development Tools
+### 🗄️ Databases
 
-![Development Tools](https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode)
+![Databases](https://skillicons.dev/icons?i=postgres,mysql&theme=dark)
+
+`PostgreSQL` `MySQL` `H2 Database`
+
+### 🔧 Development Tools
+
+![Tools](https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode&theme=dark)
+
+### ☁️ Cloud Deployment
+
+![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 
 ---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## 🚀 Featured Projects
 
-### 🚕 RideSwift — Real-Time Driver Matching
-
-A Spring Boot-based ride-booking backend designed for real-time driver tracking, nearby driver searches, and ride allocation.
-
-**Tech Stack:** Java, Spring Boot, Redis GEO, Apache Kafka, Docker Compose.
-
-**Key Features:**
-
-- Real-time driver location tracking.
-- Nearby driver searches using Redis GEO.
-- Driver matching and ride allocation.
-- Event-driven communication using Apache Kafka.
-- Infrastructure management using Docker Compose.
-- REST API testing using Postman.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shekh-Dalim/SmartRide)
-
----
-
-### ✈️ Airline Booking System
-
-A backend-based Airline Booking System currently under development using Spring Boot and PostgreSQL.
-
-**Tech Stack:** Java, Spring Boot, PostgreSQL.
-
-**Status:** 🚧 Under Development
-
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=From+Ideas+to+Applications;Building+Real+World+Projects;Learning+Through+Development" alt="Project Animation"/>
+</p>
 
 ### 👨‍💼 Employee Management System
 
-A RESTful backend application for managing employee records and business operations.
+![Status](https://img.shields.io/badge/Status-Deployed-22C55E?style=for-the-badge)
 
-**Tech Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, H2 Database.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![JPA](https://img.shields.io/badge/Spring_Data_JPA-2563EB?style=flat-square)
+![H2](https://img.shields.io/badge/H2_Database-0891B2?style=flat-square)
+
+A Spring Boot-based RESTful backend application for managing employee records and business operations.
 
 **Key Features:**
 
@@ -124,15 +201,19 @@ A RESTful backend application for managing employee records and business operati
 - Spring Data JPA derived queries.
 - Cloud deployment on Render.
 
-[![Live API](https://img.shields.io/badge/Live_API-00C853?style=for-the-badge&logo=render&logoColor=white)](https://employee-management-system-k493.onrender.com/employee)
+[![Live API](https://img.shields.io/badge/Explore_Live_API-22C55E?style=for-the-badge&logo=render&logoColor=white)](https://employee-management-system-k493.onrender.com/employee)
 
 ---
 
 ### 🔐 Authentication System
 
-A full-stack authentication application focused on secure user authentication and authorization.
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-7C3AED?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Tech Stack:** Java, Spring Boot, Spring Security, JWT, React.js, PostgreSQL.
+An authentication application focused on secure user authentication and authorization.
 
 **Key Features:**
 
@@ -147,9 +228,11 @@ A full-stack authentication application focused on secure user authentication an
 
 ### 🛡️ Custom Spring Security
 
-A custom authentication and authorization system implemented using Spring Security.
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![JPA](https://img.shields.io/badge/JPA-2563EB?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square)
 
-**Tech Stack:** Java, Spring Boot, Spring Security, JPA, PostgreSQL.
+A custom authentication and authorization system implemented using Spring Security.
 
 **Key Features:**
 
@@ -163,92 +246,164 @@ A custom authentication and authorization system implemented using Spring Securi
 
 ---
 
+### 🚕 RideSwift — Real-Time Driver Matching
+
+![Status](https://img.shields.io/badge/Status-Learning_Project-7C3AED?style=for-the-badge)
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis_GEO-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+A hands-on Spring Boot ride-booking backend project focused on learning real-time driver matching and event-driven backend development.
+
+**Project Features & Learning Focus:**
+
+- Spring Boot-based ride-booking REST APIs.
+- Real-time driver location tracking.
+- Nearby driver searches using Redis GEO.
+- Driver matching and ride allocation.
+- Event-driven communication using Apache Kafka.
+- Docker Compose for infrastructure management.
+- REST API testing using Postman.
+
+[![Source Code](https://img.shields.io/badge/View_Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shekh-Dalim/SmartRide)
+
+---
+
+### ✈️ Airline Booking System
+
+![Status](https://img.shields.io/badge/Status-Under_Development-F59E0B?style=for-the-badge)
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square)
+
+An airline booking backend application currently under development using Java, Spring Boot, and PostgreSQL.
+
+---
+
 ### 🏥 Hospital Management System
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-0891B2?style=flat-square)
 
 A backend application focused on hospital management operations and RESTful API development.
 
-**Tech Stack:** Java, Spring Boot, REST APIs.
-
 ---
 
-## 💻 Other Projects
+## 💻 Additional Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| React.js Website | Modern and responsive web application | React.js, Tailwind CSS |
-| AI Chatbot | Interactive AI chatbot interface | HTML, CSS, JavaScript |
-| Personal Portfolio | Responsive portfolio showcasing projects and skills | HTML, CSS, JavaScript |
+| 🌐 React.js Website | Responsive web application | React.js, Tailwind CSS |
+| 🤖 AI Chatbot | Interactive chatbot interface | HTML, CSS, JavaScript |
+| 🎨 Personal Portfolio | Personal developer portfolio | HTML, CSS, JavaScript |
+
+<p align="center">
+  <a href="https://github.com/Shekh-Dalim?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_My_Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+  </a>
+</p>
 
 ---
 
-## 🧠 Currently Exploring
+<!-- ==================== LEARNING JOURNEY ==================== -->
 
-- Microservices Architecture
-- Distributed Systems
-- Event-Driven Architecture
-- Redis and Apache Kafka
-- System Design
-- Docker and Cloud Deployment
-- Scalable Backend Development
+## 🌱 Currently Learning & Exploring
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Learning+Redis+and+Apache+Kafka;Exploring+Microservices;Understanding+System+Design;Growing+as+a+Backend+Developer" alt="Learning Animation"/>
+</p>
+
+![Learning Technologies](https://skillicons.dev/icons?i=redis,kafka,docker&theme=dark)
+
+| Technology | Learning Focus |
+|---|---|
+| Redis | Caching and geospatial queries |
+| Apache Kafka | Event-driven communication |
+| Docker | Containerization and Docker Compose |
+| Microservices | Service-based architecture fundamentals |
+| System Design | Architectural fundamentals |
+| Distributed Systems | Core concepts |
+
+> These technologies are part of my ongoing learning journey. I am developing practical knowledge through hands-on projects and continuous learning.
 
 ---
+
+<!-- ==================== CODING ACHIEVEMENTS ==================== -->
 
 ## 🏆 Coding Achievements
 
-<p>
-  <img src="https://img.shields.io/badge/DSA_Problems-600%2B-2EA44F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LeetCode_Rating-1357-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Codeforces_Rating-830-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/DSA_Problems-600%2B-22C55E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LeetCode-1357-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Codeforces-830-2563EB?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </p>
 
-- 🧩 Solved 600+ Data Structures and Algorithms problems.
-- 🏅 Maximum LeetCode contest rating: 1357.
-- 🏅 Maximum Codeforces contest rating: 830.
-- 💡 Passionate about competitive programming and problem-solving.
+<div align="center">
+
+| Achievement | Record |
+|---|---|
+| 🧩 Data Structures and Algorithms | **600+ Problems Solved** |
+| 🏅 LeetCode Maximum Contest Rating | **1357** |
+| 🏅 Codeforces Maximum Contest Rating | **830** |
+
+</div>
+
+Passionate about problem-solving, competitive programming, and continuous improvement.
 
 ---
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shekh-Dalim&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Shekh-Dalim&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub Statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shekh-Dalim&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shekh-Dalim&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Shekh-Dalim&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img width="75%" src="https://streak-stats.demolab.com/?user=Shekh-Dalim&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak"/>
 </p>
 
 ---
 
-## 📈 Contribution Activity
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Shekh-Dalim&theme=tokyo-night&hide_border=true)
-
----
+<!-- ==================== CONNECT ==================== -->
 
 ## 🤝 Let's Connect
 
 <p align="center">
   <a href="mailto:dalim2002shekh@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/Shekh-Dalim">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://github.com/Shekh-Dalim?tab=repositories">
+    <img src="https://img.shields.io/badge/My_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
   </a>
 </p>
 
 ---
 
-<h3 align="center">💡 Keep Learning, Keep Building, Keep Growing.</h3>
+<!-- ==================== ANIMATED FOOTER ==================== -->
 
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&height=60&lines=Keep+Learning;Keep+Building;Keep+Growing;One+Commit+at+a+Time" alt="Footer Animation"/>
+</p>
+
+<h3 align="center">
+  💙 Passion for Coding. Commitment to Learning.
+</h3>
+
+<p align="center">
+  ⭐ Thank you for visiting my GitHub profile!
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:1a1b27&height=100&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:1D4ED8,70:7C3AED,100:0891B2&height=140&section=footer" alt="Footer"/>
 </p>
