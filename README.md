@@ -379,6 +379,19 @@ Passionate about problem-solving, competitive programming, and continuous improv
 
 ## 🐍 Contribution Snake
 
+
+## 🧩 LeetCode Statistics
+
+<p align="center">
+  <a href="https://leetcode.com/u/Shekh_Dalim/">
+    <img width="30%" src="https://leetcard.jacoblin.cool/Shekh_Dalim?theme=dark&font=Fira%20Code&ext=heatmap&border=1" alt="LeetCode Statistics"/>
+  </a>
+</p>
+
+---
+
+
+
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/Shekh-Dalim/Shekh-Dalim/output/snake.svg" alt="Snake Animation"/>
 </p>
