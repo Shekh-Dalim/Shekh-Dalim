@@ -28,7 +28,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Animation"/>
+<img align="right" width="320" src="./assets/developer.gif" alt="Personalized Neon Java Developer Animation"/>
 
 I'm a **Java Full Stack Developer** from India with a strong interest in backend development, secure RESTful APIs, and practical software solutions.
 
