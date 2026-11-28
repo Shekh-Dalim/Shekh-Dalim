@@ -377,7 +377,6 @@ Passionate about problem-solving, competitive programming, and continuous improv
 <!-- ==================== CONNECT ==================== -->
 
 
-## 🐍 Contribution Snake
 
 
 ## 🧩 LeetCode Statistics
@@ -391,6 +390,7 @@ Passionate about problem-solving, competitive programming, and continuous improv
 ---
 
 
+## 🐍 Contribution Snake
 
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/Shekh-Dalim/Shekh-Dalim/output/snake.svg" alt="Snake Animation"/>
