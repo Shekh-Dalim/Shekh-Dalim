@@ -2,7 +2,7 @@
 <!-- ==================== PREMIUM HEADER ==================== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:1D4ED8,70:7C3AED,100:0891B2&height=250&section=header&text=SHEKH%20DALIM&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Java%20Full%20Stack%20Developer&descSize=23&descAlignY=55" alt="Shekh Dalim"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:1D4ED8,70:7C3AED,100:0891B2&height=250&section=header&text=Shekh%20Dalim&fontSize=75&fontColor=FFFFFF&stroke=38BDF8&strokeWidth=1.5&animation=twinkling&fontAlignY=35&desc=Java%20Full%20Stack%20Developer&descSize=23&descAlignY=55" alt="Shekh Dalim"/>
 </p>
 
 <h2 align="center">👋 Hello World! Welcome to My GitHub</h2>
