@@ -28,7 +28,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="320" src="./assets/developer.gif" alt="Personalized Neon Java Developer Animation"/>
+<img align="right" width="240" src="./assets/developer.gif" alt="Personalized Neon Java Developer Animation"/>
 
 I'm a **Java Full Stack Developer** from India with a strong interest in backend development, secure RESTful APIs, and practical software solutions.
 
@@ -178,8 +178,6 @@ Murshidabad College of Engineering and Technology
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=From+Ideas+to+Applications;Building+Real+World+Projects;Learning+Through+Development" alt="Project Animation"/>
 </p>
-
- 
 
 ### 👨‍💼 Employee Management System
 
@@ -376,9 +374,6 @@ Passionate about problem-solving, competitive programming, and continuous improv
 
 <!-- ==================== CONNECT ==================== -->
 
-
-
-
 ## 🧩 LeetCode Statistics
 
 <p align="center">
@@ -389,7 +384,6 @@ Passionate about problem-solving, competitive programming, and continuous improv
 
 ---
 
-
 ## 🐍 Contribution Snake
 
 <p align="center">
@@ -397,7 +391,6 @@ Passionate about problem-solving, competitive programming, and continuous improv
 </p>
 
 ---
-
 
 ## 🤝 Let's Connect
 
