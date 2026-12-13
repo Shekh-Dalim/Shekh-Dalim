@@ -1,4 +1,3 @@
-
 <!-- ==================== PREMIUM HEADER ==================== -->
 
 <p align="center">
@@ -12,7 +11,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full_Time-Developer-22C55E?style=for-the-badge" alt="Employment"/>
   <img src="https://img.shields.io/badge/JSpiders-Trained-7C3AED?style=for-the-badge" alt="Training"/>
   <img src="https://img.shields.io/badge/B.Tech-CSE-2563EB?style=for-the-badge" alt="Education"/>
 </p>
@@ -32,8 +30,7 @@
 
 I'm a **Java Full Stack Developer** from India with a strong interest in backend development, secure RESTful APIs, and practical software solutions.
 
-- 💼 Currently working as a **Full-Time Junior Java Full Stack Developer at Yolopment Private Limited**.
-- 📚 Completed **Java Full Stack Development Training at JSpiders**.
+- 📚 Completed **6 months of training as a Java Full Stack Developer at JSpiders**.
 - 🎓 B.Tech graduate in Computer Science and Engineering.
 - ☕ Java is my primary programming language.
 - 💻 Familiar with C and C++ programming.
@@ -74,24 +71,6 @@ I'm a **Java Full Stack Developer** from India with a strong interest in backend
 
 ---
 
-<!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
-
-## 💼 Professional Experience
-
-### Junior Java Full Stack Developer
-
-**Yolopment Private Limited**
-
-![Employment](https://img.shields.io/badge/Employment-Full_Time-22C55E?style=flat-square)
-![Duration](https://img.shields.io/badge/Jan_2026-Present-2563EB?style=flat-square)
-
-- Developing responsive web interfaces using HTML, CSS, and JavaScript for live client projects.
-- Supporting RESTful API integration and frontend-backend communication.
-- Collaborating with developers and clients on requirements analysis and software development.
-- Working on debugging, troubleshooting, and issue resolution.
-
----
-
 <!-- ==================== TECHNICAL TRAINING ==================== -->
 
 ## 📚 Technical Training
@@ -101,7 +80,7 @@ I'm a **Java Full Stack Developer** from India with a strong interest in backend
 ![Training](https://img.shields.io/badge/Technical_Training-Completed-22C55E?style=flat-square)
 ![Duration](https://img.shields.io/badge/July_2025-December_2025-7C3AED?style=flat-square)
 
-Successfully completed Java Full Stack Development training with hands-on experience in:
+Completed the 6-month Java Full Stack Developer training program at JSpiders with hands-on experience in:
 
 - Core Java, Object-Oriented Programming, Collections, and Exception Handling.
 - Spring Boot, Spring MVC, Hibernate, and JPA.
@@ -230,7 +209,7 @@ An authentication application focused on secure user authentication and authoriz
 
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![JPA](https://img.shields.io/badge/JPA-2563EB?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 A custom authentication and authorization system implemented using Spring Security.
 
